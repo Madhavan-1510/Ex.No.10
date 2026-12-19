@@ -1,7 +1,7 @@
 # EX.NO.10 – CONTENT CREATION USING PROMPT PATTERNS
 
-**Name:** Madhavan R
-**Reg. No.:** 212223060142
+## Name: Madhavan R
+## Reg. No.: 212223060142
 
 ## AIM
 
